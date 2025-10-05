@@ -57,3 +57,5 @@ SSD UserBenchmark: https://ssd.userbenchmark.com/
 CrystalDiskInfo GitHub: https://github.com/shiz
 PassMark PerformanceTest: https://www.passmark.com/products/performanceTest_hdd.php
 
+https://spdk.io/doc/performance_reports.html узкоо по nvme nvmeof, но по нынешним временам полезно
+https://www.snia.org/sites/default/files/Emerald%20Training%20-%20Enterprise%20Storage%20Part%203%20-%20Storage%20Performance.pdf ну и SNIA по взрослому, хотя те же ядро в своей статье их не жаловали за отсталость и академизм
