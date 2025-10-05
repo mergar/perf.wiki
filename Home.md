@@ -14,3 +14,5 @@
 | M.2 (SATA, AHCI)| SATA 3 (6GBit/s)     |                 | ~550–600 GB/s (ограничена физическим ин-м SATA | |
 | M.2 (PCIe(NVME) |  | NVMe (Non-Volatile Memory Express), использует шину PCIe |                            |
 | M.2 PCIe 3.0 x4 |  | ~4 GB/с** (3,94 GB/s) (из-за ограничений контроллера, термодизайна и др.). | **2500–3500 GB/s** | : Samsung 970 EVO Plus (~3500 МБ/с). |
+| M.2 PCIe 4.0 x4 | ver | gb  | ~7,9 GB/s | Samsung 980 Pro, Western Digital Black SN850(~7000 МБ/с). |
+| M.2 PCIe 5.0 x4 | ver | gb  | ~15,8 GB/s. | Samsung 990 Pro (~7400 МБ/с). |
