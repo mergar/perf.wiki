@@ -34,3 +34,10 @@
 
 
 ##  таблица скоростей дисков
+
+Рандомная выборка HDD и характеристик
+
+| Vendor  | Model                  | RPM    | Max Speed (MB/s) | Interface  |
+| --------| ---------------------- | ------ | ---------------- | ---------- |
+| Seagate | Exos X15 ST18000NM000J | 15.000 |  ~260            | SAS 12Gb/s |
+| Seagate | Mach.2 Exos 2X14       | 7.200  | ~524 boasts a 524MB/s sustained transfer rate (outer diameter) of 304/384 random read/write IOPS, and a 4.16 ms average latency. Its sequential read/write speeds can challenge inexpensive SATA/SAS SSD1s (at a far lower cost-per-TB). | SAS 12Gb/s | SAS 12Gb/s |
