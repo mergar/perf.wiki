@@ -41,3 +41,19 @@
 | --------| ---------------------- | ------ | ---------------- | ---------- |
 | Seagate | Exos X15 ST18000NM000J | 15.000 |  ~260            | SAS 12Gb/s |
 | Seagate | Mach.2 Exos 2X14       | 7.200  | ~524 boasts a 524MB/s sustained transfer rate (outer diameter) of 304/384 random read/write IOPS, and a 4.16 ms average latency. Its sequential read/write speeds can challenge inexpensive SATA/SAS SSD1s (at a far lower cost-per-TB). | SAS 12Gb/s | SAS 12Gb/s |
+| WD       | Ultrastar DCHC550 HUH1515SS DWD | 15.000 |  ~250            | SAS 12Gb/s |
+| WD       | Ultrastar C15K500SS D000        | 15.000 |  ~220            | SAS 6Gb/s |
+| Toshiba  | MG09ACA1 5TE205 (AL15SE series) | 15.000 |  ~261            | SAS 12Gb/s |
+
+
+Ресурсы и инструменты, которые позволяют получать скоростные характеристики дисков и SSD:
+Вендоры:
+- **Samsung**: [samsung.com/ssd2](https://www.samsung.com/semiconductor/minisite/ssd/).
+- **Western Digital**: [wd.com/products3](https://www.wd.com/products/).
+- **Crucial**: [crucial.com4](https://www.crucial.com/).
+3rd-party:
+OpenBenchmarking.org5 (Phoronix Test Suite) (API: https://openbenchmarking.org/api )
+SSD UserBenchmark: https://ssd.userbenchmark.com/
+CrystalDiskInfo GitHub: https://github.com/shiz
+PassMark PerformanceTest: https://www.passmark.com/products/performanceTest_hdd.php
+
